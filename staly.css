@@ -1,0 +1,324 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    --coloer-prim:#007bff;
+
+}
+.lone{
+    color: var(--coloer-prim);
+}
+
+a{
+    text-decoration: none;
+}
+#HOME nav{
+    position: fixed;
+    width: 100%;
+    z-index: 99999999999999;
+    opacity: 999999999px;
+}
+.head1{
+    background: linear-gradient(rgba(0, 0, 0, 0.607)),url(./imeg/1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.head1 h1{
+    font-size: 70px;
+    padding-bottom: 30px;
+}
+.collapse ul {
+    font-size: 16px;
+    font-weight: 800;
+    gap: 15px;
+}
+#About{
+    background-color: #1f1f1f1f;
+    overflow: hidden;
+}
+#About .text1{
+    height: 100vh;
+    margin-bottom: 70px;
+    background-color: white;
+}
+#About .text1 .sec{
+    display: flex;
+    height: 80vh;
+    width: 100%;
+}
+#About .text1 .sec .box1{
+    width: 50%;
+}
+
+#About .text1 .sec .box1 , #About .text1 .sec .box2 {
+    width: 50%;
+    height: 100%;
+}
+#Services{
+    background-color: #1f1f1f1f;
+    overflow: hidden;
+}
+#Services .icon{
+    width: 80px;
+    margin: auto;
+    height: 80px;
+    transition: all 0.5s ease;
+    border: 6px solid red !important;
+}
+#Services .sec1 .icon i{
+    transition: all 0.5s ease;
+}
+#Services .sec1:hover .icon i{
+    color: white;
+}
+#Services .sec1:hover .icon {
+    color: white;
+    border: 5px rgba(255, 255, 255, 0.637) solid !important;
+   background-color: rgba(0, 0, 0, 0.774);
+}
+#Services .container .sec1 .bg-white{
+    border-radius: 10px;
+}
+.progress1 , .progress2 , .progress3 , .progress4 {
+    width: 100%;
+    height: 10px;
+    background: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.progress1 ,.progress2 ,.progress3 ,.progress4{
+    width: 100%;
+}
+.progress1 .progress-bar {
+    width: 85%;
+    height: 100%;
+    background: var(--coloer-prim);
+} 
+.progress2 .progress-bar {
+    width: 75%;
+    height: 100%;
+    background: var(--coloer-prim);
+} 
+.progress3 .progress-bar {
+    width: 50%;
+    height: 100%;
+    background: var(--coloer-prim);
+} 
+.progress4 .progress-bar {
+    width: 90%;
+    height: 100%;
+    background: var(--coloer-prim);
+} 
+#About .sec .box2 p {
+    color: rgba(0, 0, 0, 0.411);
+}
+.text-4 .icon{
+    display: block;
+        width: 80px;
+        margin: auto;
+        height: 80px;
+        transition: all 0.5s ease;
+        border: 7px solid rgba(255, 255, 255, 0.689) !important;
+}
+.text-4 .cont{
+    height: 60vh;
+}
+.text-4 .fluie .cont{
+    background: linear-gradient(rgba(0, 26, 112, 0.607)), url(./imeg/3.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#Work{
+    background-color: #1f1f1f1f;
+}
+#Work .text-5 .row .box{
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);;
+}
+#Work .container .top div , #Blog .box div{
+    border: var(--coloer-prim) solid ;
+    width: 50px;
+    height: 5px;
+    background-color: var(--coloer-prim) !important;
+}
+#Work .container .row .box .box2 .icon{
+            width: 50px;
+            height: 50px;
+            border: 2px solid var(--coloer-prim);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--coloer-prim);
+}
+#Work .container .row .box .imeg{
+    overflow: hidden;
+}
+#Work .container .row .box .imeg img{
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+#Work .container .row .box .imeg:hover img{
+    transform: scale(1.3);
+}
+#Work .container .row .box .box2 .cont span {
+    color: var(--coloer-prim);
+}
+.text-box{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#007bff85), url(./imeg/5.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+   border-radius: 50%;
+}
+.boxs {
+    position: relative;
+}
+.boxs .text .text-h6{
+    position: relative;
+    
+}
+#Blog .boxs{
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+#Blog .boxs {
+    position: relative;
+        display: inline-block;
+}
+#Blog .boxs .text .box{
+     position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -10%);
+        background-color: #007bff;
+        color: white;
+        border-radius: 4px;
+        font-weight: 100;
+}
+#Blog .boxs .text .box h6{
+    padding: 6px 16px;
+    margin-bottom: 0;
+    font-weight: 100;
+    font-size: 13px;
+        font-family: sans-serif;
+}
+#Blog .boxs .text a , #Blog .boxs .cont .imeg span {
+    transition: color 0.3s ease;
+}
+#Blog .boxs .text a:hover{
+    color: var(--coloer-prim) !important;
+}
+#Blog .boxs .cont .imeg span:hover{
+    color: var(--coloer-prim) !important;
+}
+#Blog .boxs .cont .imeg img{
+    width: 30px;
+}
+#Blog .boxs .cont .imeg:hover , #Blog .boxs .imeg{
+    cursor: pointer;
+}
+#Blog .boxs .cont{
+    background-color: #1f1f1f1f;
+}
+#Blog {
+    background-color: #1f1f1f1f ;
+}
+#Blog .box-blog{
+    background-color: ;
+}
+#contact{
+    overflow: hidden;
+    background: linear-gradient(#007bff92), url(./imeg/5.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#contact .contact-box{
+    margin-top: 100px;
+    margin-bottom: 40px;
+    height: 120%;
+}
+#contact .container .contact-6{
+    display: flex;
+    
+}
+#contact .container .contact-6 .box1 {
+    width: 50%;
+}
+#contact .container .contact-6 .test{
+    border: var(--coloer-prim) 2px solid;
+    width: 100px;
+    margin-bottom: 30px;
+}
+textarea {
+    width: 100%;
+    height: 200px;
+    resize: none;
+}
+.botn button{
+    border: 2px solid transparent;
+}
+.botn button:hover{
+    color: white;
+    border: 2px rgba(255, 255, 255, 0.637) solid !important;
+    background-color: rgba(0, 0, 0, 0.774); 
+}
+.End{
+    background-color: #074e99de;
+}
+
+
+@media screen and (max-width:768px)
+{
+    #contact .container .contact-6 {
+            display: block;
+        }
+    #About .text1 .sec {
+            display: block;
+        }
+    #About .text1 .sec .box1 {
+                    width: 100%;
+        }
+        
+    #About .text1 .sec .box1 , #About .text1 .sec .box2 {
+                    width: 100%;
+                    height: 100%;
+        }
+        .progress1,
+        .progress2,
+        .progress3,
+        .progress4 {
+            width: 50%;
+        }
+        #About .text1 .sec .box1 .text22 {
+            display: flex;
+        }
+    
+        #About .text1 .sec .box1 .text22 .cont1,
+        .cont2 {
+            width: 50%;
+        }
+        .head1 h1 {
+            font-size: 30px;
+            padding-bottom: 10px;
+        }
+}
